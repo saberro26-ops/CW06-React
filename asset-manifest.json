@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/CW06-React/static/css/main.18ac8f37.css",
+    "main.js": "/CW06-React/static/js/main.27f64e95.js",
+    "static/media/glyphicons-halflings-regular.svg": "/CW06-React/static/media/glyphicons-halflings-regular.060b2710bdbbe3dfe48b.svg",
+    "static/media/glyphicons-halflings-regular.ttf": "/CW06-React/static/media/glyphicons-halflings-regular.4692b9ec53fd5972caa2.ttf",
+    "static/media/glyphicons-halflings-regular.woff": "/CW06-React/static/media/glyphicons-halflings-regular.82b1212e45a2bc35dd73.woff",
+    "static/media/glyphicons-halflings-regular.eot": "/CW06-React/static/media/glyphicons-halflings-regular.5be1347c682810f199c7.eot",
+    "static/media/glyphicons-halflings-regular.woff2": "/CW06-React/static/media/glyphicons-halflings-regular.be810be3a3e14c682a25.woff2",
+    "index.html": "/CW06-React/index.html",
+    "main.18ac8f37.css.map": "/CW06-React/static/css/main.18ac8f37.css.map",
+    "main.27f64e95.js.map": "/CW06-React/static/js/main.27f64e95.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.18ac8f37.css",
+    "static/js/main.27f64e95.js"
+  ]
+}
